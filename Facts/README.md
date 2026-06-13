@@ -99,7 +99,9 @@ Now that we have the password, we can try to look if there is a user associated 
 
 We are now able to login with the private key and get access to the machine:
 
-`$ ssh -i id_key trivia@facts.htb`
+```bash
+$ ssh -i id_key trivia@facts.htb
+```
 
 ## Privilege Escalation
 
