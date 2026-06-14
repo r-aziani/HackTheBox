@@ -16,7 +16,7 @@ Navigating through the page, the only interesting thing we find is the `Staff Lo
 
 ![login](images/login.png)
 
-We successfully login we default credentials `admin:admin`
+We successfully login with default credentials `admin:admin`
 
 ![web2](images/web2.png)
 
